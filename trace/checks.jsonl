@@ -1,0 +1,13 @@
+{"minute_utc":"2026-12-17T23:49Z","action":"parallel sums, random split case","excerpt":"fail 671 0.024549623992750624","note":"individual bound, discarded"}
+{"minute_utc":"2026-12-17T23:50Z","action":"first mixed determinant expansion","excerpt":"error 0.012834359311967608","note":"discarded; missing W"}
+{"minute_utc":"2026-12-17T23:53Z","action":"first low-weight polynomial expansion","excerpt":"negative 0","note":"split case"}
+{"minute_utc":"2026-12-17T23:54Z","action":"single parallel sum at an orientation endpoint","excerpt":"bad 80 0.002119427353427423","note":"discarded"}
+{"minute_utc":"2026-12-17T23:55Z","action":"quartic coefficient probes","excerpt":"7384 -0.011033615217559934","note":"negative linear coefficients"}
+{"minute_utc":"2026-12-17T23:56Z","action":"trial skew correction","excerpt":"60 -0.195752","note":"baseline still fails"}
+{"minute_utc":"2026-12-17T23:58Z","action":"split.py","excerpt":"row 0 positive terms 954692 degrees (24, 13, 6, 3, 6, 3, 3, 0)"}
+{"minute_utc":"2026-12-18T00:00Z","action":"direct.py","excerpt":"160 direct rational matrices: determinant scaling, lower bound and all three coefficient weights match"}
+{"minute_utc":"2026-12-18T00:04Z","action":"square.py","excerpt":"200 exact matrix pairs, six ratios each, both orientations and transition i=n: square and two sign polynomials agree"}
+{"minute_utc":"2026-12-18T00:08Z","action":"high certificate exploratory run","excerpt":"done [0, 0, 0, 0, 0, 0, 0, 0, 0] 63.58","note":"last group, negative counts by power; elapsed seconds"}
+{"minute_utc":"2026-12-18T00:10Z","action":"planes.py","excerpt":"700 complex five-plane systems; 173 canonical triples; 60 all split"}
+{"minute_utc":"2026-12-18T00:13Z","action":"spread.py","excerpt":"direct inverse, both singular 2x2 endpoints and spread comparison verified"}
+{"minute_utc":"2026-12-18T00:15Z","action":"high.py output check","excerpt":"determinant region 1 d power 3 positive coefficients 14845194 85506838","note":"last row and total"}

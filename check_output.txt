@@ -1,0 +1,34 @@
+Author checks for PC-90259. Not an official checker verdict.
+
+split.py
+row 0 positive terms 954692 degrees (24, 13, 6, 3, 6, 3, 3, 0)
+row 1 positive terms 1072036 degrees (25, 14, 6, 3, 6, 3, 3, 0)
+row 2 positive terms 1190766 degrees (26, 15, 6, 3, 6, 3, 3, 0)
+
+direct.py
+160 direct rational matrices: determinant scaling, lower bound and all three coefficient weights match
+
+high.py
+constant region 0 d power 0 positive coefficients 184461
+constant region 0 d power 1 positive coefficients 227502
+constant region 0 d power 2 positive coefficients 265365
+constant region 1 d power 0 positive coefficients 507483
+constant region 1 d power 1 positive coefficients 514411
+constant region 1 d power 2 positive coefficients 514411
+determinant region 0 d power 0 positive coefficients 5047995
+determinant region 0 d power 1 positive coefficients 5711993
+determinant region 0 d power 2 positive coefficients 6305079
+determinant region 0 d power 3 positive coefficients 6883306
+determinant region 1 d power 0 positive coefficients 14757954
+determinant region 1 d power 1 positive coefficients 14870842
+determinant region 1 d power 2 positive coefficients 14870842
+determinant region 1 d power 3 positive coefficients 14845194
+
+square.py
+200 exact matrix pairs, six ratios each, both orientations and transition i=n: square and two sign polynomials agree
+
+planes.py
+700 complex five-plane systems; 173 canonical triples; 60 all split
+
+spread.py
+direct inverse, both singular 2x2 endpoints and spread comparison verified

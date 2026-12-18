@@ -1,0 +1,14 @@
+constant region 0 d power 0 positive coefficients 184461
+constant region 0 d power 1 positive coefficients 227502
+constant region 0 d power 2 positive coefficients 265365
+constant region 1 d power 0 positive coefficients 507483
+constant region 1 d power 1 positive coefficients 514411
+constant region 1 d power 2 positive coefficients 514411
+determinant region 0 d power 0 positive coefficients 5047995
+determinant region 0 d power 1 positive coefficients 5711993
+determinant region 0 d power 2 positive coefficients 6305079
+determinant region 0 d power 3 positive coefficients 6883306
+determinant region 1 d power 0 positive coefficients 14757954
+determinant region 1 d power 1 positive coefficients 14870842
+determinant region 1 d power 2 positive coefficients 14870842
+determinant region 1 d power 3 positive coefficients 14845194
