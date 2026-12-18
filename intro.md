@@ -1,6 +1,6 @@
-# Excluding every rank-one site in dimension six
+# The KCBS crossing-score bound holds in dimension six
 
-**Xinglang Zhang** (Independent Researcher) and **Zhiqing Cui** (HKUST) / Partial result for PC-90259 / 18 December 2026 UTC
+**Xinglang Zhang** (Independent Researcher) and **Zhiqing Cui** (HKUST) / PC-90259 / Proposed proof / 18 December 2026 UTC
 
 For orthogonal projections $P_i$ on $\mathbb C^6$, $P_iP_{i+1}=0$ cyclically modulo five, use
 $$
@@ -8,7 +8,9 @@ $$
  M=\max_i\|[P_i,P_{i+2}]\|\ \|[P_{i+1},P_{i+3}]\|.
 $$
 
-**Theorem.** If any projection has rank one then $V\le M$. A violation in dimension six would require five planes with one or two isolated edges in chord order having both squared principal cosines at most $1/2$; all other edges must straddle $1/2$. We do not decide existence in this remaining case.
+**Theorem.** $V\le M$ in dimension six, with arbitrary ranks, including $M=0$. Thus the least complex dimension for a strict violation is seven by the [seven-dimensional rational example](https://github.com/DelicateNorman/kcbs-threshold/blob/7eb7d67b3c038f0955201e1b7be2621c9e3ee30d/boundary.md). This answers the fixed-dimension question of [Physics Commons PC-90259](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90259), not the optimal universal constant.
+
+The [first version](https://github.com/DelicateNorman/pc-90259/tree/2e5caf5ead462bc682f9c9754a74b6a59d557cab) excluded every rank-one site and narrowed the five-plane case. The [low-edge argument](low.md) and its [certificate](low_signs.md) now exclude the last cases. All claims are for review.
 
 ## Inputs
 
@@ -41,4 +43,4 @@ $$
  z^* R z>t+t^2\ell D,\qquad
  R=\left(I+(tI+\ell g)^{-1}+(tI+\ell h)^{-1}\right)^{-1}.
 $$
-We exclude the possibilities [both outer spectra split](split.md) and [one high throughout](high.md). We then consider [consequences for five planes](planes.md) and give an independent [singular-value bound](spread.md).
+We exclude the possibilities [both outer spectra split](split.md) and [one high throughout](high.md). The [five-plane argument](planes.md) uses the split comparison and the low-edge argument. The final [singular-value bound](spread.md) is independent and optional.

@@ -11,3 +11,13 @@
 {"minute_utc":"2026-12-18T00:10Z","action":"planes.py","excerpt":"700 complex five-plane systems; 173 canonical triples; 60 all split"}
 {"minute_utc":"2026-12-18T00:13Z","action":"spread.py","excerpt":"direct inverse, both singular 2x2 endpoints and spread comparison verified"}
 {"minute_utc":"2026-12-18T00:15Z","action":"high.py output check","excerpt":"determinant region 1 d power 3 positive coefficients 14845194 85506838","note":"last row and total"}
+{"minute_utc":"2026-12-18T00:20Z","action":"low-edge exploration: selected crossing products 0,1,4","excerpt":"014 0 0.019502367935537026"}
+{"minute_utc":"2026-12-18T00:21Z","action":"differential evolution, first exploratory gap","excerpt":"3.689582848625202e-07"}
+{"minute_utc":"2026-12-18T00:26Z","action":"orientation check, second derivative","excerpt":"2*t**4*(r - s)**2*(t + 1)**2"}
+{"minute_utc":"2026-12-18T00:32Z","action":"candidate constant weights, adverse sample","excerpt":"0.2 -0.04523099356449759"}
+{"minute_utc":"2026-12-18T00:35Z","action":"region 0 raw monomial count and negatives before positive multipliers","excerpt":"23023 (17, 8, 8, 3, 3, 0) 81"}
+{"minute_utc":"2026-12-18T00:38Z","action":"row 1 adverse search for the old ratio-dependent weight","excerpt":"-0.47979006170905275"}
+{"minute_utc":"2026-12-18T00:41Z","action":"low.py","excerpt":"29 groups; 5256036 positive terms"}
+{"minute_utc":"2026-12-18T00:41Z","action":"low_id.py","excerpt":"residual identity: all coefficients of the sextic match"}
+{"minute_utc":"2026-12-18T00:43Z","action":"frames.py","excerpt":"232 weighted rational six-spaces; 4 sextic comparisons each; all normalized polynomial tests match"}
+{"minute_utc":"2026-12-18T00:47Z","action":"substitute.py","excerpt":"58 comparisons to the middle singular frames modulo 1000000009 matched; missing-factor controls distinguished"}

@@ -32,3 +32,55 @@ planes.py
 
 spread.py
 direct inverse, both singular 2x2 endpoints and spread comparison verified
+
+low.py
+region 0 choices 0 0 positive terms 35983
+region 1 choices 1 0 positive terms 26468
+region 1 choices 2 0 positive terms 46276
+region 2 choices 1 0 positive terms 33264
+region 2 choices 2 0 positive terms 59550
+region 3 choices 1 0 positive terms 103664
+region 3 choices 2 0 positive terms 194400
+region 4 choices 1 0 positive terms 161975
+region 4 choices 2 0 positive terms 284200
+region 5 choices 1 1 positive terms 30973
+region 5 choices 1 2 positive terms 50675
+region 5 choices 2 1 positive terms 50675
+region 5 choices 2 2 positive terms 88079
+region 6 choices 1 1 positive terms 46464
+region 6 choices 1 2 positive terms 82368
+region 6 choices 2 1 positive terms 82317
+region 6 choices 2 2 positive terms 150229
+region 7 choices 1 1 positive terms 125664
+region 7 choices 1 2 positive terms 209088
+region 7 choices 2 1 positive terms 234410
+region 7 choices 2 2 positive terms 396498
+region 8 choices 1 1 positive terms 195825
+region 8 choices 1 2 positive terms 304590
+region 8 choices 2 1 positive terms 341196
+region 8 choices 2 2 positive terms 539762
+region 9 choices 1 1 positive terms 196300
+region 9 choices 1 2 positive terms 304895
+region 9 choices 2 1 positive terms 341138
+region 9 choices 2 2 positive terms 539110
+29 groups; 5256036 positive terms
+
+low_id.py
+matrix entries, trace, determinant, invariant B, orientation deficit: exact
+residual identity: all coefficients of the sextic match
+
+frames.py
+232 weighted rational six-spaces; 4 sextic comparisons each; all normalized polynomial tests match
+
+substitute.py
+0 2 checks, cumulative
+1 6 checks, cumulative
+2 10 checks, cumulative
+3 14 checks, cumulative
+4 18 checks, cumulative
+5 26 checks, cumulative
+6 34 checks, cumulative
+7 42 checks, cumulative
+8 50 checks, cumulative
+9 58 checks, cumulative
+58 comparisons to the middle singular frames modulo 1000000009 matched; missing-factor controls distinguished
